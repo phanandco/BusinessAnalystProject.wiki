@@ -30,7 +30,7 @@ https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 3. OpCon and life cycle stages are defined.
 4. Alternative solutions are identified.
 5. The preferred solutions are selected and defined.
-6. Any systems or services that demanded mission analysis are available.
+6. Any systems or services that demand mission analysis are available.
 7. Documented problems and opportunities as well as potential solutions are established.
 
 - To prepare for mission analysis, review the identified problems and opportunities respective to the goals and objectives, define mission analysis strategy, plan the required operational support for the mission analysis, and obtain access.
@@ -57,6 +57,15 @@ https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 - Provide descriptions of business procedures and plans.
 - Define business operational rules, policies, and requirements.
 - Quality control, Structure control.
+
+## An Introduction to Business Analysis and the Business Analyst Process Framework
+https://www.bridging-the-gap.com/business-analysis-process/
+
+- Step 1: Get familiarized with one role and goals, stakeholders, the project's business objectives and scope, and the operation of existing systems and processes.
+- Step 2: Discovering expectations from stakeholders, and developing shared project understanding among parties. 
+- Step 3: Define a solution approach and scope of project participants.
+- Step 4: Formulate a Business Analysis plan by selecting the most appropriate approach to the project, formulate a requirement of deliveries to stakeholders, and identify the timeline of completion.
+
 
 
 # My Business Analysis
