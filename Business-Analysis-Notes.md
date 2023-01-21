@@ -5,4 +5,12 @@
 
 # Reading Notes
 
+## Business or Mission Analysis Wiki
+(https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
+- SoI (system of interest): recognition of the socio-econ. and technological problems and opportunities, then deliver the requirements to clients, stakeholders, or customers
+-Purpose of Mission Analysis is to analyze potential solutions and conceptualize mission opportunities to proceed with taking advantage of the opportunities.
+- Mathematical analysis, modeling, simulation, visualization, and other analytical tools can help deliver the mission/objective a mission analyst and stakeholder are trying to achieve.
+
+
+
 # My Business Analysis
