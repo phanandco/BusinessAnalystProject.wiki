@@ -44,4 +44,19 @@ https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 
 ![image](https://user-images.githubusercontent.com/93420338/213890123-2f9effd4-d148-4553-9227-7bb1491f7e56.png)
 
+## 29148-2018 9.3 Business requirements specification (BRS) content
+https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
+
+- Define the business scope by the business domain by name, range of business activities, the scope of operational system being developed or changed
+- Define concerns and problems.
+- Define major stakeholder and their influence on the operation of the business system.
+- Define internal and external environmental factors that have an influence on the operation of the business system.
+- Define mission, goals, and objectives.
+- Define the business model and expected achievable business mission.
+- Describe the overall strategy through a project portfolio, a long-term system plan, and a database config.
+- Provide descriptions of business procedures and plans.
+- Define business operational rules, policies, and requirements.
+- Quality control, Structure control.
+
+
 # My Business Analysis
