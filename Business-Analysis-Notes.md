@@ -23,6 +23,7 @@ https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 ## 29148-2018 6.2 Business or mission analysis process
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 - Outcomes of the successful implementation of the Business or Mission Analysis process:
+
 a) The problem or opportunity space is defined.
 b) Solution is defined.
 c) OpCon and life cycle stages are defined.
