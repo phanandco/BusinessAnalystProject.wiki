@@ -7,6 +7,7 @@
 
 ## Business or Mission Analysis Wiki
 https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
+
 - SoI (system of interest): recognition of the socio-econ. and technological problems and opportunities, then deliver the requirements to clients, stakeholders, or customers.
 -Purpose of Mission Analysis is to analyze potential solutions and conceptualize mission opportunities to proceed with taking advantage of the opportunities.
 - Mathematical analysis, modeling, simulation, visualization, and other analytical tools can help deliver the mission/objective a mission analyst and stakeholder are trying to achieve.
@@ -22,6 +23,7 @@ https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
 ## 29148-2018 6.2 Business or mission analysis process
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
+
 - Outcomes of the successful implementation of the Business or Mission Analysis process:
 1. The problem or opportunity space is defined.
 2. Solution is defined.
@@ -37,4 +39,7 @@ https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 concepts.
 ## 29148-2018 8.2.2 BRS example outline
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
+
+- the purpose of the requirement clause of the BRS is to come to a unanimous decision among the stakeholders about the understanding of the requirements
+https://user-images.githubusercontent.com/93420338/213890030-1f6b89fc-3b92-4566-b3fa-cd5af830950d.png
 # My Business Analysis
