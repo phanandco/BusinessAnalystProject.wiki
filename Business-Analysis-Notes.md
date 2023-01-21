@@ -22,5 +22,5 @@ https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
 ## 29148-2018 6.2 Business or mission analysis process
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
--
+- Hi
 # My Business Analysis
