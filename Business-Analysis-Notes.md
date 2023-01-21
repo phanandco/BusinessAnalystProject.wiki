@@ -64,7 +64,25 @@ https://www.bridging-the-gap.com/business-analysis-process/
 - Step 1: Get familiarized with one role and goals, stakeholders, the project's business objectives and scope, and the operation of existing systems and processes.
 - Step 2: Discovering expectations from stakeholders, and developing shared project understanding among parties. 
 - Step 3: Define a solution approach and scope of project participants.
-- Step 4: Formulate a Business Analysis plan by selecting the most appropriate approach to the project, formulate a requirement of deliveries to stakeholders, and identify the timeline of completion.
+- Step 4: Formulate a Business Analysis plan by selecting the most appropriate approach to the project, formulate a requirement of deliveries to stakeholders, and identify the completion timeline.
+
+## Research / Information Literacy 
+https://sites.google.com/site/profvanselow/success/research?pli=1
+
+- The skill of research requires identifying and collecting accurate, credible information from external resources with the aspects of collecting from different mediums and traceability of the source, identifying the value of the information, and exploring resources with an expert.
+- Resources can range from books, magazines, newspapers, research papers, or even electronic like Google Scholar with power searching and many other academic databases.
+- Florida Gulf Coast University and other universities have their own academic educational database.
+
+## Weigers "Software Requirements" book Ch. 4 The business analyst
+
+- Business analysis includes eliciting, analyzing, documenting, and validating the needs of the project stakeholders.
+- Enhance communication between customers and the development team
+- Organize dedicated a team of specialists who could perform certain tasks.  These team members include a project manager, product manager, product owner, subject matter expert (SME), developer, and sometimes even user.
+- Business analyst's tasks include: Defining business requirements, planning approach, identifying stakeholders and users, finalizing, documenting and analyzing requirements, communicating and delivering requirements, and facilitating and managing requirements.
+- Skills required of an analyst are listening, interviewing and questioning, critical thinking, analytical, learning, facilitation, leadership, observational, communications, organization skills, and creativity.
+- The discovery of project and business history is encouraged.
+
+## Weigers "Software Requirements" book Ch. 5 Establishing the business requirements
 
 
 
