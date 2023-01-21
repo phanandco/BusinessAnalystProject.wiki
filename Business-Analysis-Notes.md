@@ -41,5 +41,5 @@ concepts.
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 
 - the purpose of the requirement clause of the BRS is to come to a unanimous decision among the stakeholders about the understanding of the requirements
-https://user-images.githubusercontent.com/93420338/213890030-1f6b89fc-3b92-4566-b3fa-cd5af830950d.png
+![figure 5](https://user-images.githubusercontent.com/93420338/213890030-1f6b89fc-3b92-4566-b3fa-cd5af830950d.png)
 # My Business Analysis
