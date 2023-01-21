@@ -34,4 +34,6 @@ g) Documented problems and opportunities as well as potential solutions are esta
 - To define the problems and opportunity space, analyze the problems and opportunity with trade-space factors in mind, analyze the feedback, define the mission problem or opportunity, define operational ideas and life cycle stages, and identify alternative solutions.
 - To evaluate alternative solutions, evaluations and assessments of potential solutions are required, select the more desirable solutions, maintain tracking of the mission analysis, and provide the OpsCon, with the acquisition, deployment, support, and retirement
 concepts.
+## 29148-2018 8.2.2 BRS example outline
+https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 # My Business Analysis
