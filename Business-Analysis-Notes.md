@@ -23,7 +23,6 @@ https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 ## 29148-2018 6.2 Business or mission analysis process
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686
 - Outcomes of the successful implementation of the Business or Mission Analysis process:
-
 a) The problem or opportunity space is defined.
 b) Solution is defined.
 c) OpCon and life cycle stages are defined.
@@ -31,6 +30,7 @@ d) Alternative solutions are identified.
 e) The preferred solutions are selected and defined.
 f) Any systems or services that demanded mission analysis are available.
 g) Documented problems and opportunities as well as potential solutions are established.
+
 - To prepare for mission analysis, review the identified problems and opportunities respective to the goals and objectives, define mission analysis strategy, plan the required operational support for the mission analysis, and obtain access.
 - To define the problems and opportunity space, analyze the problems and opportunity with trade-space factors in mind, analyze the feedback, define the mission problem or opportunity, define operational ideas and life cycle stages, and identify alternative solutions.
 - To evaluate alternative solutions, evaluations and assessments of potential solutions are required, select the more desirable solutions, maintain tracking of the mission analysis, and provide the OpsCon, with the acquisition, deployment, support, and retirement
