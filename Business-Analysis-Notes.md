@@ -96,3 +96,8 @@ https://github.com/orgs/phanandco/projects/3?pane=issue&itemId=18599707
 
 
 # My Business Analysis
+
+- To prepare for the creation of the Business Requirements Specification, the preparation of general questions and example scenarios is required. Defining and establishing basic rules and policies is also important. An understanding of the business/ mission objectives is obviously required. It would also be crucial to prepare resources, plan scope and agendas, and learn about the stakeholders. The change in the development life cycle and operation is also something that one would prepare to encounter. User feedback and documentation are also necessary to formulate the Business Requirements Specification. Learning how to properly formulate requirements under various types.
+- To maximize the skill of research, it is required to cite from educational organizations, credible news articles, and academic database libraries, University affiliates will have the ability to access their own institution's database library with academic articles and research papers. The more recent the published date, the more accurate a resource is to cite. Google Scholar is also an option to cite in academic writing. Follow certain citing formats listed in the rubric.
+- The ability to ask questions is one of the abilities to acquire and apply as needed. Feedback is also important for your systems' improvement and refinement. Knowing your own personalized learning style is also a very crucial ability. An individual can have visual aid such as diagrams to deliver knowledge and concept.
+
