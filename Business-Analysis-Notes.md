@@ -89,7 +89,7 @@ https://sites.google.com/site/profvanselow/success/research?pli=1
 - A scope document would require the business' background, opportunity, objectives, potential, vision, risks, functionality, release plan, and limitations.
 - In the business context, stakeholder profiles, priorities, and deployment info. need to be included in the scope and vision document.
 - The scope of agile project needs to be managed, with multiple iterations through different timeboxes, taking different approaches.
-
+- The context diagram visually establishes the boundary and connections between the developing system and everything else.
 
 ## Business Analysis.md
 https://github.com/orgs/phanandco/projects/3?pane=issue&itemId=18599707
