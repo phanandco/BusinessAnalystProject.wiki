@@ -83,7 +83,9 @@ https://sites.google.com/site/profvanselow/success/research?pli=1
 - The discovery of project and business history is encouraged.
 
 ## Weigers "Software Requirements" book Ch. 5 Establishing the business requirements
-
+-
+## Business Analysis.md
+https://github.com/orgs/phanandco/projects/3?pane=issue&itemId=18599707
 
 
 # My Business Analysis
