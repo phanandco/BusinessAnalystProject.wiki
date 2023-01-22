@@ -1,4 +1,4 @@
-# ****Business Analysis GitHub Project by Khang Phan
+# Business Analysis GitHub Project by Khang Phan
 - Objectives:
 1. Understanding the required skills and processes of a Business Analyst and the benefits if BA is successfully delivered.
 2. Understanding the elements necessary to formulate Business Requirements Specification
