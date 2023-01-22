@@ -83,7 +83,14 @@ https://sites.google.com/site/profvanselow/success/research?pli=1
 - The discovery of project and business history is encouraged.
 
 ## Weigers "Software Requirements" book Ch. 5 Establishing the business requirements
--
+- Business requirements must be unanimously agreed upon and every party should proceed within the requirement.
+- A project without a clear direction is most likely to be a disaster.
+- To define the business requirements, it is necessary to identify the desired business benefits, the product vision and project scope, conflicting business requirements.
+- A scope document would require the business' background, opportunity, objectives, potential, vision, risks, functionality, release plan, and limitations.
+- In the business context, stakeholder profiles, priorities, and deployment info. need to be included in the scope and vision document.
+- The scope of agile project needs to be managed, with multiple iterations through different timeboxes, taking different approaches.
+
+
 ## Business Analysis.md
 https://github.com/orgs/phanandco/projects/3?pane=issue&itemId=18599707
 
