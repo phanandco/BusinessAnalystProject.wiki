@@ -17,7 +17,7 @@
 - Different wordage or keywords may change the priority of a requirement.
 - Requirements can be demonstrated using use cases. 
 
-[ ISO/IEC/IEEE 291480-2018 5.2.4 - Requirements Construct](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686)
+[ ISO/IEC/IEEE 291480-2018 5.2.4](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686)
 
 ## Characteristics of individual requirements
 -  Requirements must be unambiguous, complete, singular, feasible, and verifiable.
@@ -31,6 +31,7 @@
 - Avoid unclear and vague vocabulary.
 - Requirements should be documented carefully since they can be a guideline or they could change later in the development process.
 - Definitions should be declared before being included in the requirement.
+
 [ ISO/IEC/IEEE 291480-2018 5.2.7](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686)
 
 ## Requirements attributes
