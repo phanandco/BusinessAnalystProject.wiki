@@ -49,7 +49,7 @@
 - It is a complete requirement since no further context needed to be introduced to comprehend the requirement above.
 - The sample requirement is unambiguous because it can only be interpreted in one way.
 - It can be verified 24 hours before project deployment.
-- It is conforming to following the standard template.
+- It is conforming for following the standard template.
 ## Requirements language criteria
 - Identifier: Requirement identified as "up-to-date-1".
 - Version: Revision 1.0
