@@ -42,7 +42,7 @@
 [ISO/IEC/IEEE 291480-2018 5.2.8](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686)
 
 # Sample Requirement Statement
-- After introducing a project, the calendar and team information shall update and refresh the application system at least 24 hours before the project is deployed.
+- After introducing a project, the calendar and team information shall update and refresh within the application system at least 24 hours before the project is deployed.
 ## Characteristics of this individual requirement
 - According to section 5.2.5 titled "Characteristics of individual requirements", the sample requirement above is necessary and appropriate because it's one of the system's basic functionalities.
 - The requirement is singular by mentioning the capability, constraint, and quality within a single requirement, mentioning it shall do something under a constraint of 24 hours before deployment. 
