@@ -10,10 +10,19 @@
 - Non-functioning requirements are the need to optimize and finalize a prototype to become a polished final product.
 
 ## Requirements Construct
-- Specifying requirements is a critical part of the requirements engineering process because it's is the outline for the overall product or process.
+- Specifying requirements is a critical part of the requirements engineering process because it is the outline for the overall product or process.
+- Templates, diagrams, and other visual aids can be used to demonstrate requirements.
+- Requirements like functional requirements, non-functional requirements, and constraints, should be assessed.
+- Requirements can be made up of smaller, more detailed requirements.
 [ ISO/IEC/IEEE 291480-2018 5.2.4](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686)
 ## Characteristics of individual requirements
+- Validation is the process of accessing and analyzing stakeholders' specified requirements and needs.
+- The validation process should be planned and executed periodically within the timeframes, using various methods.
+- Results from validation should be recorded to adjust requirements accordingly. 
+- The validation process can only be finished when the requirements are finalized or the product is successfully delivered.
+[ ISO/IEC/IEEE 291480-2018 5.2.5](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686)
 ## Requirements language criteria
+[ ISO/IEC/IEEE 291480-2018 5.2.7](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8559686)
 ## Requirements attributes
 # Sample Requirement Statement
 ## Characteristics of this individual requirement
